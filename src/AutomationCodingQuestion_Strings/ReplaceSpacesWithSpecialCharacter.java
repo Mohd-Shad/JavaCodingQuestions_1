@@ -1,4 +1,4 @@
-package AutomationCodingQuestion;
+package AutomationCodingQuestion_Strings;
 
 public class ReplaceSpacesWithSpecialCharacter {
     public static void main(String[] args){

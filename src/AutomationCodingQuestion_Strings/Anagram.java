@@ -1,4 +1,4 @@
-package AutomationCodingQuestion;
+package AutomationCodingQuestion_Strings;
 import java.util.Arrays;
 
 public class Anagram {

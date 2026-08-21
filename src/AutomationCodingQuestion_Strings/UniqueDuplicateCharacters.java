@@ -1,4 +1,4 @@
-package AutomationCodingQuestion;
+package AutomationCodingQuestion_Strings;
 
 public class UniqueDuplicateCharacters {
     public static void main(String[] args){

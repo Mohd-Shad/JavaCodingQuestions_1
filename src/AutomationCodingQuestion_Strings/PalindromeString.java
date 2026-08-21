@@ -1,4 +1,4 @@
-package AutomationCodingQuestion;
+package AutomationCodingQuestion_Strings;
 
 public class PalindromeString {
     //A palindrome string is a sequence of characters that reads the same forward and backward (for example, "racecar" or "madam")
